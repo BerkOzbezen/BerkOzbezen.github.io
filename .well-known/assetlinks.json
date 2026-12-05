@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.berkozbezen.tadim",
+      "sha256_cert_fingerprints": [
+        "77:A2:08:8F:7C:EB:EB:DF:29:6D:96:7F:CD:B5:C0:A7:5D:CC:F5:E5:69:AA:76:A0:7A:C2:AE:35:DC:FB:25:CF"
+      ]
+    }
+  }
+]
